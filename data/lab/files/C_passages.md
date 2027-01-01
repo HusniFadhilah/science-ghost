@@ -1,8 +1,8 @@
 # Citation context corpus (C_passages)
 
-Citing sentences with neighbours. Labels are rule-based machine labels; none human reviewed.
+Citing sentences with neighbours, from dated research records citing study-sample papers. Labels are rule-based machine labels; none human reviewed.
 
-- Rows: 1,798
+- Rows: 1,243
 - Version: sgr-1025531bd849
 - Source and licence: PMC open-access, CC BY / CC0 only
 - Coverage: a stratified sample of retracted papers, not all retractions; OpenAlex citation coverage and dates are incomplete or wrong for some records.
@@ -17,9 +17,9 @@ Citing sentences with neighbours. Labels are rule-based machine labels; none hum
 | citing_id | object | 0 |
 | pmcid | object | 0 |
 | license | object | 0 |
-| citing_date | object | 23 |
+| citing_date | object | 0 |
 | retraction_date | object | 0 |
-| section | object | 69 |
+| section | object | 21 |
 | before | object | 0 |
 | sentence | object | 0 |
 | after | object | 0 |

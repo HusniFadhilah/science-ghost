@@ -1,10 +1,10 @@
 # Reproducibility audit: module 02, Citation intent in sentences that cite retracted publications
 
-Generated 2027-01-01. Status shown in the app: **Requires manual review**.
+Generated 2027-01-02. Status shown in the app: **Requires manual review**.
 
 | Check | State | Evidence |
 |---|---|---|
-| Run recorded in registry | pass | module_02-citation_intent-20261231T032811943071 |
+| Run recorded in registry | pass | module_02-citation_intent-20270101T201519235860 |
 | Dataset version and seed recorded | pass | sgr-1025531bd849, seed 20261231 |
 | Rerun reproduces the metrics | not checked | no rerun performed |
 | Temporal leakage tests | not applicable | not a time-split prediction task |
@@ -23,4 +23,5 @@ Reproduce: `python3 -m research.module_02.run`
 - `module_02-citation_intent-20261231T032244520096`: failed
 - `module_02-citation_intent-20261231T032251931176`: failed
 - `module_02-citation_intent-20261231T032329970277`: failed
-- `module_02-citation_intent-20261231T032811943071`: completed
+- `module_02-citation_intent-20261231T032811943071`: completed (superseded: Machine labels were applied to a passage set that included retraction notices, other excluded records and showcase papers. Passages restricted on 2027-01-02.)
+- `module_02-citation_intent-20270101T201519235860`: completed
