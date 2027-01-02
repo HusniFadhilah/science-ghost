@@ -34,7 +34,7 @@ Needs the data package unpacked over this folder (database, collected records, R
 | `tests/`, `web/tests/`, `web/e2e/` | Python, unit and browser tests |
 | `docs/` | Methodology, provenance and licensing, privacy, deployment, limitations, implementation report |
 
-No software licence has been chosen for this code. Choose one before sharing it.
+The code is released under the MIT licence (`LICENSE`). Third-party data keeps its own terms (`NOTICE.md`).
 
 ## Research laboratory
 

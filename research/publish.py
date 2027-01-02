@@ -143,7 +143,7 @@ def manuscript(m: dict, findings: list[str]) -> str:
              "Source data: Retraction Watch via Crossref, OpenAlex (CC0), OpenCitations, Europe PMC and PMC open-access articles (CC BY / CC0 passages only). "
              "Derived datasets exist locally and have not been deposited in a public archive.",
              "", "# Code availability",
-             f"Command: `{m['command']}`. The repository is not publicly released and no software licence has been chosen.",
+             f"Command: `{m['command']}`. Source code: https://github.com/HusniFadhilah/science-ghost/tree/source (MIT licence).",
              "", "# Author contributions", "[To be completed by the authors.]", "", "# Funding and competing interests", "[To be completed by the authors.]",
              "", "# Use of AI tools", "Code and this draft text were produced with an AI assistant (Claude). The authors must verify both and disclose this as their venue requires.",
              "", "# References"] + [f"{i}. {reference(k)}" for i, k in enumerate(refs, 1)]
@@ -275,7 +275,7 @@ def status_report(payload: list[dict], reproduction: dict) -> str:
               "- Human annotation and expert adjudication (needs annotators).",
               "- GPU fine-tuning of language models (no GPU).",
               "- An NLI model for claims (needs a further model download).",
-              "- Public deposit of datasets and a software licence (the owner's decision).",
+              "- Public deposit of datasets (the owner's decision).",
               "- Independent scientific review.", "", "## Overlap between modules", ""]
     lines += [f"- **{a}**: {b}" for a, b in OVERLAP]
     lines += ["", "## Reproducibility", "", "| Module | State | Note |", "|---|---|---|"]

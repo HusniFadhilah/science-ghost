@@ -32,7 +32,7 @@ https://s3-us-west-2.amazonaws.com/ai2-s2-research/scicite/scicite.tar.gz into `
 - Read the cited works in full, complete author sections, and get independent review before submitting anything.
 
 ## Data and code availability
-Derived datasets are local only. Source terms: `docs/PROVENANCE_AND_LICENSING.md`. No software licence has been chosen.
+Derived datasets are local only. Source terms: `docs/PROVENANCE_AND_LICENSING.md`. The code is under the MIT licence (`LICENSE`, `NOTICE.md`).
 
 ## Machine pre-annotation (2027-01-01)
 Two sub-agents of the same model labelled the 300 passages (`data/research/annotation/llm/`, script

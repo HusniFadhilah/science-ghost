@@ -27,7 +27,7 @@ Generated 2027-01-02.
 - Human annotation and expert adjudication (needs annotators).
 - GPU fine-tuning of language models (no GPU).
 - An NLI model for claims (needs a further model download).
-- Public deposit of datasets and a software licence (the owner's decision).
+- Public deposit of datasets (the owner's decision).
 - Independent scientific review.
 
 ## Overlap between modules
