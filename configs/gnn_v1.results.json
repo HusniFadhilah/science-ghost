@@ -1,0 +1,38 @@
+{
+ "graphsage": {
+  "seed_mae_mean": 1.3066071271896362,
+  "seed_mae_sd": 0.05816075348873995,
+  "ensemble": {
+   "mae": 1.2898168563842773,
+   "rmse": 2.6838130909678917,
+   "poisson_deviance": 1.5608024597167969
+  }
+ },
+ "same_network_no_edges": {
+  "seed_mae_mean": 1.2775901794433593,
+  "seed_mae_sd": 0.036009133121166194,
+  "ensemble": {
+   "mae": 1.26380455493927,
+   "rmse": 2.613235645204861,
+   "poisson_deviance": 1.5430752038955688
+  }
+ },
+ "difference_in_mae_graph_minus_no_edges": {
+  "difference": 0.026012356406536655,
+  "ci95": [
+   0.014462735515909687,
+   0.03939513053472083
+  ]
+ },
+ "run": "2026-12-31",
+ "torch": "2.16.0+cu132",
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "device": "cpu",
+ "max_nodes": 150
+}

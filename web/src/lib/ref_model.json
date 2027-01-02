@@ -1,0 +1,994 @@
+{
+ "features": [
+  "token_jaccard",
+  "trigram_dice",
+  "containment",
+  "year_equal",
+  "year_near",
+  "year_missing",
+  "surname_equal",
+  "surname_missing",
+  "doi_equal",
+  "doi_conflict",
+  "title_words"
+ ],
+ "coef": [
+  5.623824,
+  5.986432,
+  3.228613,
+  1.066257,
+  0.841,
+  0.0,
+  5.963603,
+  -0.681929,
+  3.272283,
+  -4.812028,
+  -0.631075
+ ],
+ "intercept": -13.392892,
+ "threshold": 0.0728,
+ "trained_on": "synthetic train split of benchmark G",
+ "test_real_f1": 0.884793,
+ "parity": [
+  {
+   "query": {
+    "doi": null,
+    "title": null,
+    "raw": "Nasser, A. B. (2020). A 67-year old man with facial droop, ataxia and vertigo. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2020",
+    "surname": "Nasser"
+   },
+   "record": {
+    "doi": "10.1002/ohn.70083",
+    "title": "Efficacy of Intraoperative Facial Nerve Monitoring in Parotidectomy: A Systematic Review and Meta‐Analysis (1970‐2025)",
+    "year": "2025",
+    "surname": "Barrameda"
+   },
+   "score": 2.6e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Study on evaluation index system for low carbon economy",
+    "raw": null,
+    "year": "2011",
+    "surname": "W"
+   },
+   "record": {
+    "doi": "10.1371/journal.pone.0299688",
+    "title": "Charting a sustainable tomorrow: Advancing urban low-carbon economies through comprehensive evaluation and promotion",
+    "year": "2024",
+    "surname": "Zhang"
+   },
+   "score": 3.5e-05
+  },
+  {
+   "query": {
+    "doi": "10.1016/j.jhazmat.2020.122768",
+    "title": "Activation of peroxymonosulfate by cobalt-impregnated biochar for atrazine degradation: The pivotal roles of persistent free radicals and ecotoxicity assessment",
+    "raw": null,
+    "year": "2020",
+    "surname": "Johnston"
+   },
+   "record": {
+    "doi": "10.1016/j.envpol.2021.118342",
+    "title": "Quorum sensing - a promising tool for degradation of industrial waste containing persistent organic pollutants",
+    "year": "2021",
+    "surname": "Tripathi"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Vancomycin-resistant enterococcal infections",
+    "raw": null,
+    "year": "2000",
+    "surname": "Murry"
+   },
+   "record": {
+    "doi": "10.1111/iwj.14653",
+    "title": "Effect of intra-wound vancomycin on the surgical site wound infection after spinal surgery: A meta-analysis",
+    "year": "2024",
+    "surname": "Yang"
+   },
+   "score": 1.2e-05
+  },
+  {
+   "query": {
+    "doi": "10.1038/nrcardio.2017.34",
+    "title": null,
+    "raw": "Chen, A. B. (2017). Effects of dyslipidaemia on monocyte production and function in cardiovascular disease. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2017",
+    "surname": "Chen"
+   },
+   "record": {
+    "doi": "10.5935/2359-4802.20180038",
+    "title": "Neutrophil-Lymphocyte Ratio in the Evaluation of Risk for Cardiovascular Disease Development",
+    "year": "2018",
+    "surname": "Santos"
+   },
+   "score": 4e-06
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": null,
+    "raw": "Wu H, Rothermel B, Kanatous S, Rosenberg P, Naya FJ, Activation of MEF2 by muscle activity is mediated through a calcineurin-dependent pathway, in: The EMBO journal, vol. 20, p. 6414-23, 2001",
+    "year": "",
+    "surname": ""
+   },
+   "record": {
+    "doi": "10.1016/j.biopha.2021.112608",
+    "title": "mPEG-b-P(Glu-co-Phe) nanoparticles increase gastric retention time and gastric ulcer treatment efficacy of 20(S)-ginsenoside Rg3",
+    "year": "2021",
+    "surname": "Cao"
+   },
+   "score": 2.4e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "iTSA: an improved Tunicate Swarm Algorithm for defensive resource assignment problem",
+    "raw": null,
+    "year": "2022",
+    "surname": "Yadav"
+   },
+   "record": {
+    "doi": "10.1109/cctae.2010.5544119",
+    "title": "A novel particle swarm optimization algorithm",
+    "year": "2010",
+    "surname": "Wang"
+   },
+   "score": 3.8e-05
+  },
+  {
+   "query": {
+    "doi": "10.3233/jad-2008-13406",
+    "title": "Amyloids: Friend or Foe?",
+    "raw": null,
+    "year": "2007",
+    "surname": "Lin"
+   },
+   "record": {
+    "doi": "10.1515/9783486852769-034",
+    "title": "Autorinnen und Autoren",
+    "year": "2010",
+    "surname": "Lutz"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": "10.1109/icemms.2011.6015740",
+    "title": "On the Collective PetitionIssue in Chioa from the Perspective of RightR elief Strategy",
+    "raw": null,
+    "year": "2011",
+    "surname": "Luo"
+   },
+   "record": {
+    "doi": "10.1016/j.jesp.2010.05.018",
+    "title": "Think and act globally, think and act locally: Cooperation depends on matching construal to action levels in social dilemmas",
+    "year": "2010",
+    "surname": "Sanna"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Size and diffusion effects on the oxidation of formic acid and ethanol on platinum nanoparticles",
+    "raw": null,
+    "year": "2011",
+    "surname": ""
+   },
+   "record": {
+    "doi": "10.4314/jfas.v10i5s.59",
+    "title": "Temperature effect on synthesis of amphiphilic gold nanoparticles",
+    "year": "2018",
+    "surname": "Jang"
+   },
+   "score": 4.1e-05
+  },
+  {
+   "query": {
+    "doi": "10.1007/s13300-018-0497-y",
+    "title": "Could Intensive Blood Pressure Control Really Reduce Diabetic Retinopathy Outcomes? Evidence from Meta-Analysis and Trial Sequential Analysis from Randomized Controlled Trials",
+    "raw": null,
+    "year": "2019",
+    "surname": "Zhou"
+   },
+   "record": {
+    "doi": "10.1007/s13300-018-0497-y",
+    "title": "Could Intensive Blood Pressure Control Really Reduce Diabetic Retinopathy Outcomes? Evidence from Meta-Analysis and Trial Sequential Analysis from Randomized Controlled Trials",
+    "year": "2018",
+    "surname": "Zhou"
+   },
+   "score": 0.999984
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "In situ-forming hydrogels for sustained ophthalmic drug delivery",
+    "raw": null,
+    "year": "2007",
+    "surname": "Nanjawade"
+   },
+   "record": {
+    "doi": "10.1002/app.33496",
+    "title": "Drug release properties of poly(vinyl pyrrolidone)/acrylic acid copolymer hydrogels",
+    "year": "2011",
+    "surname": "Alarifil"
+   },
+   "score": 1.3e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Toxicity of the sawdust used for phosphorus recovery in a eutrophic reservoir: experiments with Lactuca sativa and Allium cepa",
+    "raw": null,
+    "year": "2021",
+    "surname": "Gao"
+   },
+   "record": {
+    "doi": "10.1021/jacs.3c01766",
+    "title": "Two-Dimensional Violet Phosphorus P11: A Large Band Gap Phosphorus Allotrope",
+    "year": "2023",
+    "surname": "Cicirello"
+   },
+   "score": 1.2e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Influence of Aerobic Exercise Load nItensity",
+    "raw": null,
+    "year": "2024",
+    "surname": "Zhao"
+   },
+   "record": {
+    "doi": "10.1109/icbbe.2011.5781658",
+    "title": "Influence of evaporation on aliphatics in diesel oil",
+    "year": "2011",
+    "surname": "Liu"
+   },
+   "score": 3.5e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": null,
+    "raw": "Snider, A. B. (2025). The Study of the Resurgence of Measles, a Vaccine-Preventable Illness, and How Present Concerns Differ from Earlier Expectations of Measles Eradication. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2025",
+    "surname": "Snider"
+   },
+   "record": {
+    "doi": "10.1155/2021/6660102",
+    "title": "A Novel Structure of Blockchain Applied in Vaccine Quality Control: Double-Chain Structured Blockchain System for Vaccine Anticounterfeiting and Traceability",
+    "year": "2021",
+    "surname": "Qiu"
+   },
+   "score": 4.3e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Delineation of a bacterial starvation stress response network which can mediate antibiotic tolerance development",
+    "raw": null,
+    "year": "2010",
+    "surname": "Fung"
+   },
+   "record": {
+    "doi": "10.1109/appeec.2010.5448594",
+    "title": "Valuation of Mineral Resources, Cost and Sustainable Development",
+    "year": "2010",
+    "surname": "Gao"
+   },
+   "score": 9.4e-05
+  },
+  {
+   "query": {
+    "doi": "10.2147/ijn.s196256",
+    "title": "IR-Enhanced Photothermal Therapeutic Effect of Graphene Magnetit Nanocomposite on Human Livre nacer HepG2 Cell Model",
+    "raw": null,
+    "year": "2019",
+    "surname": "Salaheldin"
+   },
+   "record": {
+    "doi": "10.1038/s41598-018-26790-x",
+    "title": "The toxicity and therapeutic effects of single-and multi-wall carbon nanotubes on mice breast cancer",
+    "year": "2018",
+    "surname": "Kavosi"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Placenta Growth Factor-1 Exerts Time-Dependent Stabilization of Adherens Junctions Following VEGF-Induced Vascular Permeability",
+    "raw": null,
+    "year": "2011",
+    "surname": "Cai"
+   },
+   "record": {
+    "doi": "10.1371/journal.pone.0018076",
+    "title": "Placenta Growth Factor-1 Exerts Time-Dependent Stabilization of Adherens Junctions Following VEGF-Induced Vascular Permeability",
+    "year": "2011",
+    "surname": "Cai"
+   },
+   "score": 0.999708
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Augmented Reality Interface for Comjlex Anatomy Learning in the",
+    "raw": null,
+    "year": "2021",
+    "surname": "Wirza"
+   },
+   "record": {
+    "doi": "10.1155/2021/9981821",
+    "title": "Effect of Nursing Intervention in the Operating Room Based on Simple Virtual Reality Augmented Technology on Preventing Gastrointestinal Surgical Incision Infection",
+    "year": "2021",
+    "surname": "Wang"
+   },
+   "score": 7e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Gustatory Stimuli Representing Different Perceptual Qualities Elicit Distinct Patterns of Neuropeptide Secretion from Taste Buds",
+    "raw": null,
+    "year": "2013",
+    "surname": "Geraedts"
+   },
+   "record": {
+    "doi": "10.3758/s13414-023-02684-7",
+    "title": "Insights into the perceptual moment theory: Experimental evidence from simultaneity judgment",
+    "year": "2023",
+    "surname": "Lahkar"
+   },
+   "score": 1.2e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Mediterranean Diet and Osteoarticular",
+    "raw": null,
+    "year": "2021",
+    "surname": "Tseng"
+   },
+   "record": {
+    "doi": "10.1155/2021/2852661",
+    "title": "The Potential Mechanism of Exercise Combined with Natural Extracts to Prevent and Treat Postmenopausal Osteoporosis",
+    "year": "2021",
+    "surname": "Zhou"
+   },
+   "score": 1.1e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Controlling the Oligomerization State of Aβ-Derived Peptides with Light",
+    "raw": null,
+    "year": "2018",
+    "surname": "Y"
+   },
+   "record": {
+    "doi": "10.1038/srep46581",
+    "title": "Verteporfin-induced formation of protein cross-linked oligomers and high molecular weight complexes is mediated by light and leads to cell toxicity",
+    "year": "2017",
+    "surname": "Konstantinou"
+   },
+   "score": 1.6e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": null,
+    "raw": "Kumar, A. B. (2012). C-Terminal Turn Stability Determines Assembly Differences between Aβ40 and Aβ42. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2012",
+    "surname": "Kumar"
+   },
+   "record": {
+    "doi": "10.3233/jad-2011-110914",
+    "title": "Regional comparison of the neurogenic effects of CNTF-derived peptides and cerebrolysin in AβPP transgenic mice",
+    "year": "2011",
+    "surname": "Rockenstein"
+   },
+   "score": 2e-05
+  },
+  {
+   "query": {
+    "doi": "10.3390/tropicalmed8010034",
+    "title": "Knowledge, Attitude and Practices towards the Prevention of Schistosomiasis Mansoni in",
+    "raw": null,
+    "year": "2023",
+    "surname": "Li"
+   },
+   "record": {
+    "doi": "10.1080/01443615.2022.2036960",
+    "title": "Knowledge, attitude, and practice of obstetricians towards vaginal birth after caesarean in Egypt",
+    "year": "2022",
+    "surname": "Khamees"
+   },
+   "score": 1.1e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Inventions to promote the wearing of hearing protection",
+    "raw": null,
+    "year": "2012",
+    "surname": "El"
+   },
+   "record": {
+    "doi": "10.1002/14651858.cd005234.pub5",
+    "title": "Interventions to promote the wearing of hearing protection (Pub 5)",
+    "year": "2012",
+    "surname": "Dib"
+   },
+   "score": 0.182749
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Does white wine quhlify for Fpench paradox? Comparison of the cardioprotective effects of rde and",
+    "raw": null,
+    "year": "2009",
+    "surname": "Dudley"
+   },
+   "record": {
+    "doi": "10.1007/s00210-008-0287-6",
+    "title": "Comparison of Cardioprotective Effects Using Salvianolic Acid B and Benazepril for the Treatment of Chronic Myocardial Infarction in Rats",
+    "year": "2008",
+    "surname": "He"
+   },
+   "score": 0.000487
+  },
+  {
+   "query": {
+    "doi": "10.1155/2021/7179632",
+    "title": null,
+    "raw": "Lv, A. B. (2021). Speckle Tracking Aloirtmh-Based Ultrasonic Cardizgram in Evaluation of the Efficacy fo Dexmedetomidine Combined with Bundle Strategyo n Patients with Severe Sepsis. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2021",
+    "surname": "Lv"
+   },
+   "record": {
+    "doi": "10.1155/2022/9415694",
+    "title": "E-Health Ultrasonic Diagnostic Monitoring for Analysis of Cardiac Insufficiency and Neuronal Regulation in Patients with Sepsis in Emergency Department under Image Reconstruction Algorithm",
+    "year": "2022",
+    "surname": "Fang"
+   },
+   "score": 1e-06
+  },
+  {
+   "query": {
+    "doi": "10.1016/j.foodres.2013.10.026",
+    "title": "Selected bioactives from callus cultures of olives (Olea europaea L. Var. Coratina) by LC-MS",
+    "raw": null,
+    "year": "2013",
+    "surname": "Roh"
+   },
+   "record": {
+    "doi": "10.1007/s13205-017-0669-x",
+    "title": "Elucidate genetic diversity and population structure of Olea europaea L. germplasm in Iran using AFLP and IRAP molecular markers",
+    "year": "2017",
+    "surname": "Khaleghi"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": "10.1177/0030222820928148",
+    "title": "Examining Belief in a Just World, Religious Worldviews,a nd Self-zsteem Within the ramework of Terror Managemetn Theory: Mortality Salient and Nnmortality Salient Organizations",
+    "raw": null,
+    "year": "2020",
+    "surname": "Wang"
+   },
+   "record": {
+    "doi": "10.1016/j.heliyon.2024.e28210",
+    "title": "Examining the relationship between international digital trade, green technology innovation and environmental sustainability in top emerging economics",
+    "year": "2024",
+    "surname": "Wei"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Evolutionary design of constructive multilayer feedforward neural network",
+    "raw": null,
+    "year": "2012",
+    "surname": "Chen"
+   },
+   "record": {
+    "doi": "10.1155/2021/9031366",
+    "title": "Application of Neural Network Model Based on Multispecies Evolutionary Genetic Algorithm to Planning and Design of Diverse Plant Landscape",
+    "year": "2021",
+    "surname": "Wu"
+   },
+   "score": 0.000102
+  },
+  {
+   "query": {
+    "doi": "10.47278/journal.abr/2022.092",
+    "title": "HONEY: A MIRACULOUS DRUG",
+    "raw": null,
+    "year": "2022",
+    "surname": "Teyssot"
+   },
+   "record": {
+    "doi": "10.1080/0803706x.2017.1420917",
+    "title": "Anxiety and fragile learning",
+    "year": "2018",
+    "surname": "Mathew"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Sustainable Energy Efficient Human-Centered Digital Solutions for ESG Megacities Development",
+    "raw": null,
+    "year": "2022",
+    "surname": "B"
+   },
+   "record": {
+    "doi": "10.1007/s10644-024-09692-z",
+    "title": "Sustainable manufacturing intelligence: pathways for high-quality and energy efficient economic growth",
+    "year": "2024",
+    "surname": "Xia"
+   },
+   "score": 9.1e-05
+  },
+  {
+   "query": {
+    "doi": "10.2147/dddt.s81776",
+    "title": null,
+    "raw": "Chen, A. B. (2015). A Novel Glycyrrhetinic Acid-Modified Oxaliplatin Liposome for Liver-Targeting and in vitro/vivo Evaluation. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2015",
+    "surname": "Chen"
+   },
+   "record": {
+    "doi": "10.2147/dddt.s52809",
+    "title": "Glycyrrhetinic Acid-modified Chitosan Nanoparticles Enhanced the Effect of 5-fluorouracil in Murine Liver Cancer Model via Regulatory T-cells",
+    "year": "2013",
+    "surname": "Cheng"
+   },
+   "score": 1e-06
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": null,
+    "raw": "Rahman, A. B. (2020). Set-Theoretic Inequalities Based no Consex Multi-Argument Appoximate. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2020",
+    "surname": "Rahman"
+   },
+   "record": {
+    "doi": "10.3233/jifs-231724",
+    "title": "Personalized multi-attribute recommendation method based on partial order set",
+    "year": "2024",
+    "surname": "Yue"
+   },
+   "score": 8.7e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "A Neural Network-Based Method for Fast Capture and Tracking of Laser Links between Nonorbiting Platforms",
+    "raw": null,
+    "year": "2022",
+    "surname": "Li"
+   },
+   "record": {
+    "doi": "10.1016/j.oceaneng.2025.123045",
+    "title": "DMSORT: An efficient parallel maritime multi-object tracking architecture for unmanned vessel platforms",
+    "year": "2025",
+    "surname": "Tang"
+   },
+   "score": 2.3e-05
+  },
+  {
+   "query": {
+    "doi": "10.3233/jifs-235379",
+    "title": null,
+    "raw": "Xie, A. B. (2024). Synergizing enterprise resourceamanagment witht echnology through driving innovation and jrowth in business models. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2024",
+    "surname": "Xie"
+   },
+   "record": {
+    "doi": "10.1155/2022/3737998",
+    "title": "IoT Applications in the Innovation System of Enterprise Human Resource Performance Management Based on the Integration of Big Data",
+    "year": "2022",
+    "surname": "Xiao"
+   },
+   "score": 1e-06
+  },
+  {
+   "query": {
+    "doi": "10.1016/j.scitotenv.2020.141375",
+    "title": "Storm runoff geieration in headwater catchments on the Chimese Loess Plateau after long-term vegetation rhabilitation",
+    "raw": null,
+    "year": "2020",
+    "surname": "Wu"
+   },
+   "record": {
+    "doi": "10.1159/000507108",
+    "title": "The Effect of Neural Therapy on Long-Term Postoperative Discomforts after Bilateral Tubal Ligation",
+    "year": "2020",
+    "surname": "Bahat"
+   },
+   "score": 2e-06
+  },
+  {
+   "query": {
+    "doi": "10.1016/j.bodyim.2007.11.001",
+    "title": null,
+    "raw": "Rostami, A. B. (2008). Habitual negative body image thinking as psychological risk factor in adolescents. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2008",
+    "surname": "Rostami"
+   },
+   "record": {
+    "doi": "10.1080/21622965.2024.2317307",
+    "title": "Psychological Resilience, Emotional Symptoms, and Recovery Duration in Adolescent Sport-Related Concussion",
+    "year": "2024",
+    "surname": "Nahman"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": "10.1051/e3sconf/202342001010",
+    "title": "Rheological properties of wheat dough with the",
+    "raw": null,
+    "year": "2023",
+    "surname": "Gur’ev"
+   },
+   "record": {
+    "doi": "10.1007/s10722-024-02141-w",
+    "title": "Characterization of brown rust resistance in bread wheat using yield related morphological indices",
+    "year": "2024",
+    "surname": "Iqbal"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": "10.1016/j.aaen.2006.05.005",
+    "title": "Children’s Non-accidental Injuries at an Accidet and Emeregncy Department: Does the Age ofthe jhild and the Type of Injuyr Matter?",
+    "raw": null,
+    "year": "2006",
+    "surname": "Bull"
+   },
+   "record": {
+    "doi": "10.7759/cureus.7206",
+    "title": "Is Refracture a Concern Following Closed Management of Tibia Shaft Fractures in Children?",
+    "year": "2020",
+    "surname": "Ahdoot"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": "10.1371/journal.pone.0325058",
+    "title": null,
+    "raw": "Aljohani, A. B. (2023). A novel spectral transformation technique based on special functions for improved chest X-ray image classification. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2023",
+    "surname": "Aljohani"
+   },
+   "record": {
+    "doi": "10.1155/2022/7192306",
+    "title": "Research on Face Recognition Classification Based on Improved GoogleNet",
+    "year": "2022",
+    "surname": "Yu"
+   },
+   "score": 2.8e-05
+  },
+  {
+   "query": {
+    "doi": "10.1097/ceh.0000000000000295",
+    "title": "Peer-Review and Rejection Causes in Submitting Original Medical Manuscripts",
+    "raw": null,
+    "year": "2019",
+    "surname": "Linlin"
+   },
+   "record": {
+    "doi": "10.4314/jfas.v10i6s.79",
+    "title": "Guests motives for participation in peer to peer accommodation: evidence from Malaysia",
+    "year": "2018",
+    "surname": "Razli"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Preclinical assessment of Tc-99m labeled Nano colloid Liposomes as an Effective Blood Pool Radiopharmaceutical.",
+    "raw": null,
+    "year": "2020",
+    "surname": "U"
+   },
+   "record": {
+    "doi": "10.1016/j.ajp.2023.103589",
+    "title": "Construction and application of a novel clinical pharmaceutical intervention model in psychiatric hospital",
+    "year": "2023",
+    "surname": "Wu"
+   },
+   "score": 7e-06
+  },
+  {
+   "query": {
+    "doi": "10.22271/27103919.2026.v6.i7a.110",
+    "title": "Clinician communication strategies for countering vaccine-autism",
+    "raw": null,
+    "year": "2026",
+    "surname": "Wulan"
+   },
+   "record": {
+    "doi": "10.1080/15287394.2010.519317",
+    "title": "Hepatitis B Vaccination of Male Neonates and Autism Diagnosis, NHIS 1997–2002",
+    "year": "2010",
+    "surname": "Gallagher"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "The Construction oft he Development Mode of School-Enterprise Copoeartion in Higher Voctional Education",
+    "raw": null,
+    "year": "2024",
+    "surname": "Hu"
+   },
+   "record": {
+    "doi": "10.1109/icpim.2011.5983768",
+    "title": "Study of innovation and enterprise education for research oriented institutes of higher learning",
+    "year": "2011",
+    "surname": "Tong"
+   },
+   "score": 7.5e-05
+  },
+  {
+   "query": {
+    "doi": "10.1007/s11277-024-11041-2",
+    "title": null,
+    "raw": "Tu, A. B. (2024). Administrative Management Data Anomaly Access Detection Method,. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2024",
+    "surname": "Tu"
+   },
+   "record": {
+    "doi": "10.1063/5.0181890",
+    "title": "Design automated clearance system form remotely for employees based on database analysis: An applied study",
+    "year": "2023",
+    "surname": "Hadi"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Research on effectivenesse valuation of corporateculture construction basedon the neutrosophic",
+    "raw": null,
+    "year": "2022",
+    "surname": "Cui"
+   },
+   "record": {
+    "doi": "10.1007/s40273-021-01002-z",
+    "title": "The EQ-5D-5L Valuation Study in Egypt",
+    "year": "2021",
+    "surname": "Shabasy"
+   },
+   "score": 4.7e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Statins for Priaary Prevention tn Adults Aged",
+    "raw": null,
+    "year": "2017",
+    "surname": "Song"
+   },
+   "record": {
+    "doi": "10.1002/14651858.cd004968",
+    "title": "Occlusal interventions for periodontitis in adults",
+    "year": "2004",
+    "surname": "Weston"
+   },
+   "score": 0.000114
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Εμειρική αποτίμηση και συστηματική ανασκόπησηzπρογνωστικών δεικτών και",
+    "raw": null,
+    "year": "2022",
+    "surname": "Cong"
+   },
+   "record": {
+    "doi": "10.1016/j.heliyon.2022.e09873",
+    "title": "Crystal structure of the BAZ2B TAM domain",
+    "year": "2022",
+    "surname": "Feng"
+   },
+   "score": 4e-06
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Estimating Longitudinal Risks and Benefits From Cardiovascular Preventive Therapies Among Medicare Patients: The Million Hearts Longitudinal ASCVD Risk Assessment Tool: A Special Report From the American Heart Association and American College of Cardiology",
+    "raw": null,
+    "year": "2016",
+    "surname": "L"
+   },
+   "record": {
+    "doi": "10.1185/03007995.2011.570747",
+    "title": "Efficacy of oral bisphosphonates for preventing hip fracture in disabled patients with neurological diseases: a meta-analysis of randomized controlled trials among the Japanese population",
+    "year": "2011",
+    "surname": "Iwamoto"
+   },
+   "score": 1.8e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Comment to: The modified frailty index predicts postoperative morbidity in elective hernia repair patients",
+    "raw": null,
+    "year": "2024",
+    "surname": "W"
+   },
+   "record": {
+    "doi": "10.1080/14767058.2019.1569619",
+    "title": "Does timing of urinary catheter removal after elective cesarean section affects postoperative morbidity?: A prospective randomized trial",
+    "year": "2019",
+    "surname": "Aref"
+   },
+   "score": 2.5e-05
+  },
+  {
+   "query": {
+    "doi": "10.1016/j.prosdent.2021.06.025",
+    "title": "Evaluating the osteogenic potential of insulin-like growth factor-1 microspheres on osteoblastic activity around dental implants in patients with type 2 diabetes mellitus using bone scintigraphy: A split-mouth randomized controlled trial",
+    "raw": null,
+    "year": "2021",
+    "surname": "Phromnoi"
+   },
+   "record": {
+    "doi": "10.1002/14651858.cd009008.pub2",
+    "title": "Sulphonylurea monotherapy for patients with type 2 diabetes mellitus",
+    "year": "2013",
+    "surname": "Hemmingsen"
+   },
+   "score": 1e-06
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": null,
+    "raw": "Alam, A. B. (2027). Potential impact yf calcium carbide rseidue on the frehs and. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2027",
+    "surname": "Alam"
+   },
+   "record": {
+    "doi": "10.1155/2022/5337181",
+    "title": "Study on the Efficacy and Safety of Oral Care in ICU Patients Based on Meta-Analysis",
+    "year": "2022",
+    "surname": "Gao"
+   },
+   "score": 5.6e-05
+  },
+  {
+   "query": {
+    "doi": "10.1016/b978-0-12-385504-6.00007-5",
+    "title": "Regulation of Caspases in the Nervous System",
+    "raw": null,
+    "year": "2009",
+    "surname": "Deng"
+   },
+   "record": {
+    "doi": "10.1016/s0925-4773(02)00297-6",
+    "title": "Novel sites of expression of the bHLH gene NSCL1 in the developing nervous system",
+    "year": "2002",
+    "surname": "Theodorakis"
+   },
+   "score": 4e-06
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Providing sustainable catalytic solutions for",
+    "raw": null,
+    "year": "2019",
+    "surname": "Hutchings"
+   },
+   "record": {
+    "doi": "10.1109/icmlc.2009.5212642",
+    "title": "Paradigm Changing with Sustainable Economic Development in China",
+    "year": "2009",
+    "surname": "Yao"
+   },
+   "score": 1.5e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "A new cnstructed wetlnad-stable",
+    "raw": null,
+    "year": "2012",
+    "surname": "Wang"
+   },
+   "record": {
+    "doi": "10.1080/00207160512331331084",
+    "title": "A new model for distributed database systems",
+    "year": "2005",
+    "surname": "Roosta"
+   },
+   "score": 4.3e-05
+  },
+  {
+   "query": {
+    "doi": "10.3233/jifs-191973",
+    "title": "Hesitant fuzzy C-means algorithm and its application in image segmentation",
+    "raw": null,
+    "year": "2022",
+    "surname": "Zeng"
+   },
+   "record": {
+    "doi": "10.3846/16111699.2017.1415959",
+    "title": "Company financial path analysis using fuzzy c-means and its application in financial failure prediction",
+    "year": "2018",
+    "surname": "Liu"
+   },
+   "score": 6e-06
+  },
+  {
+   "query": {
+    "doi": "10.1002/adbi.201600011",
+    "title": "Devitalized Stem Cell Microsheets for Sustainable Release of Osteogenic and Vasculogenic Growth Factors and Regulation of Anti‐Inflammatory Immune Response",
+    "raw": null,
+    "year": "2016",
+    "surname": "Moeinzadeh"
+   },
+   "record": {
+    "doi": "10.1016/j.heliyon.2021.e06205",
+    "title": "Dobera glabra (Forssk.) Poir. (Salvadoraceae) phenolic constituents of the aqueous leaves extract and evaluation of its anti-inflammatory, analgesic activities",
+    "year": "2021",
+    "surname": "Emam"
+   },
+   "score": 0.0
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": "Click-chemistry approaches to p-conjugated polymers for organic electronics applications",
+    "raw": null,
+    "year": "2016",
+    "surname": "Marrocchi"
+   },
+   "record": {
+    "doi": "10.1186/s11671-022-03687-3",
+    "title": "Conductive Gels: Properties and Applications of Nanoelectronics",
+    "year": "2022",
+    "surname": "Trung"
+   },
+   "score": 2.7e-05
+  },
+  {
+   "query": {
+    "doi": null,
+    "title": null,
+    "raw": "Min, A. B. (2016). Study on the Ecoloigcal Farming ControlSystem Based. Journal of Applied Studies, 12(3), 101-118.",
+    "year": "2016",
+    "surname": "Min"
+   },
+   "record": {
+    "doi": "10.1007/s00894-015-2810-2",
+    "title": "Computational studies on the regioselectivity of metal-catalyzed synthesis of 1,2,3 triazoles via click reaction: a review",
+    "year": "2015",
+    "surname": "Hosseinnejad"
+   },
+   "score": 0.000181
+  }
+ ]
+}

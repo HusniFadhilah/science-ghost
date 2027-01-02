@@ -1,0 +1,46 @@
+[
+ [
+  "This finding was reported in a paper that has since been retracted [CITE].",
+  "retraction_ack"
+ ],
+ [
+  "Others could not reproduce the effect claimed earlier [CITE].",
+  "critical"
+ ],
+ [
+  "Cells were prepared according to the method of the original authors [CITE].",
+  "method"
+ ],
+ [
+  "Our results are consistent with earlier work [CITE].",
+  "supportive"
+ ],
+ [
+  "The protein has been implicated in tumour growth [CITE].",
+  "background"
+ ],
+ [
+  "Smith and colleagues examined this question [CITE].",
+  "neutral"
+ ],
+ [
+  "Neurite retraction was induced by the ligand [CITE].",
+  "unclear"
+ ],
+ [
+  "See also [CITE].",
+  "unclear"
+ ],
+ [
+  "The now-retracted trial drew wide attention [CITE].",
+  "retraction_ack"
+ ],
+ [
+  "The fabrication of diodes on a single fibre was reported [CITE].",
+  "neutral"
+ ],
+ [
+  "The use of antibiotics remains somewhat controversial [CITE].",
+  "unclear"
+ ]
+]

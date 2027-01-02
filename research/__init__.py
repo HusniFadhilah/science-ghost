@@ -1,0 +1,1 @@
+"""SCIENCE GHOST research laboratory."""

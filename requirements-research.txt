@@ -1,0 +1,10 @@
+# extra packages for research/ (on top of requirements.txt); versions used for the logged runs
+-r requirements.txt
+duckdb==2.0.1
+lifelines==0.30.3
+matplotlib==3.11.2
+rapidfuzz==4.0.1
+rank-bm25==0.2.2
+transformers==5.27.1
+xgboost==3.5.0
+torch-geometric==2.8.1

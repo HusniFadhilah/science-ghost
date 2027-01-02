@@ -1,0 +1,9 @@
+node_modules/
+.next/
+out/
+test-results/
+__pycache__/
+.pytest_cache/
+data/
+manuscripts/
+*.tsbuildinfo

@@ -1,0 +1,12 @@
+{
+ "01": "Determinant studies of post-retraction citation were found; a chronologically split, calibrated prediction benchmark was not found in this targeted search. That is not proof of novelty.",
+ "02": "Large context analyses exist (hsiao2022). A new contribution needs human annotation, which has not been done here.",
+ "03": "Survival analysis has been applied to Wikipedia repair and lifespans described; recurrent-event modelling of scholarly citation with a matched baseline is a narrower, incremental question.",
+ "04": "Disciplinary differences are already documented; our matched comparison is a small replication-type analysis.",
+ "05": "No prior study of prediction intervals for post-retraction citation counts was found in this search; methods are standard.",
+ "06": "Prior evidence conflicts (single-case null versus network-scale harm estimates). Our 40 matched pairs cannot settle it.",
+ "07": "Reference checking tools and matching methods exist; no novelty is claimed.",
+ "08": "Claim networks were built manually (greenberg2009); automated reliance detection for retracted claims remains unvalidated here.",
+ "09": "Retraction prediction exists (predict2025); early warning of post-retraction citation is a different target. No direct precedent found in this search.",
+ "10": "TGB provides temporal benchmarks in other domains; a citation-after-retraction benchmark was not found in this search."
+}

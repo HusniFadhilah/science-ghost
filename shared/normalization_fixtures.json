@@ -1,0 +1,19 @@
+{
+  "doi": [
+    ["10.1016/S0140-6736(97)11096-0", "10.1016/s0140-6736(97)11096-0"],
+    ["https://doi.org/10.1038/NATURE12968", "10.1038/nature12968"],
+    ["http://dx.doi.org/10.1126/science.1256151", "10.1126/science.1256151"],
+    ["doi: 10.1056/NEJMoa2007621.", "10.1056/nejmoa2007621"],
+    ["  DOI:10.1000/abc(1) ", "10.1000/abc(1)"],
+    ["(10.1000/xyz123)", "10.1000/xyz123"],
+    ["10.1000/a%2Fb", "10.1000/a/b"],
+    ["unavailable", null],
+    ["", null],
+    ["11.1000/nope", null]
+  ],
+  "title": [
+    ["  Ileal–lymphoid-nodular   Hyperplasia: a “Study”. ", "ileal lymphoid nodular hyperplasia a study"],
+    ["RETRACTED: Étude of α-synuclein", "etude of α synuclein"],
+    ["Retracted article: Foo & Bar", "foo and bar"]
+  ]
+}

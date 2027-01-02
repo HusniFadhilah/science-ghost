@@ -1,0 +1,56 @@
+{
+ "version": "rules-1.2",
+ "note": "Transparent regular-expression rules. Not trained and not evaluated against expert labels; no probability is produced. 'retraction_ack' means the citing sentence mentions a retraction; it may refer to another paper named in the same sentence.",
+ "priority": [
+  "retraction_ack",
+  "critical",
+  "method",
+  "supportive",
+  "background",
+  "neutral"
+ ],
+ "patterns": {
+  "retraction_ack": [
+   "\\b(?:was|were|been|since|later|subsequently|now|then|formerly|been formally)[ -]retracted\\b",
+   "\\bretracted (?:paper|article|study|studies|publication|work|report|data|findings|trial)\\b",
+   "\\bretraction of (?:the|this|that|their|these) (?:paper|article|study|publication|report|work|trial)\\b",
+   "[\\[(]retracted[\\])]",
+   "\\b(?:paper|article|study|publication|report) (?:has |was )?(?:since |later |subsequently )?(?:been )?(?:retracted|withdrawn)\\b",
+   "\\bretraction (?:notice|note)\\b",
+   "\\b(?:its|their) (?:subsequent |later |eventual )?retraction\\b",
+   "\\b(?:papers?|articles?|stud(?:y|ies)|reports?|publications?|journal|lancet|authors|trials?|manuscript)\\b[^.;]{0,90}\\bretract(?:ed|ions?)\\b",
+   "\\bretract(?:ed|ions?)\\b[^.;]{0,90}\\b(?:papers?|articles?|stud(?:y|ies)|reports?|publications?|journal|lancet|authors|trials?|manuscript)\\b",
+   "\\bnow[ -]withdrawn\\b"
+  ],
+  "critical": [
+   "\\b(?:contradict(?:s|ed|ing|ory)?|refut(?:e|es|ed|ing)|disput(?:e|es|ed|ing)|discredit(?:ed)?|debunk(?:ed)?)\\b",
+   "\\b(?:failed|unable|could not|did not) (?:to )?(?:be )?(?:replicate|reproduce|confirm)d?\\b",
+   "\\b(?:flawed|fraudulent|fraud|fabricated (?:data|results|findings)|data fabrication|falsif(?:ied|ication)|scientific misconduct|research misconduct)\\b",
+   "\\b(?:questioned|serious concerns|concerns (?:have been |were )?(?:raised|about|regarding))\\b",
+   "\\b(?:inconsistent with|in contrast (?:to|with)|methodological (?:flaws|limitations|problems))\\b",
+   "\\bcontroversial (?:study|paper|article|report|publication|findings|claims?)\\b"
+  ],
+  "method": [
+   "\\b(?:according to|following|as per|based on) (?:the|a) (?:previously )?(?:described |published |reported )?(?:method|protocol|procedure|approach|technique)\\b",
+   "\\b(?:as|as previously) described (?:previously|by|in)\\b",
+   "\\b(?:we|authors) (?:used|adopted|employed|applied|followed|adapted)\\b",
+   "\\b(?:was|were) (?:performed|prepared|measured|calculated|synthesi[sz]ed|isolated|assessed|conducted) (?:as|according|using|following)\\b"
+  ],
+  "supportive": [
+   "\\b(?:consistent|in agreement|in accordance|in line|concordant) (?:with|to)\\b",
+   "\\b(?:confirm(?:s|ed|ing)?|corroborat(?:e|es|ed|ing)) (?:our|the|these|this|previous|earlier)\\b",
+   "\\b(?:similar(?:ly)? to (?:our|the) (?:results|findings)|similar (?:results|findings) (?:were|have been))\\b",
+   "\\b(?:supports?|supporting) (?:our|these|this)\\b"
+  ],
+  "background": [
+   "\\b(?:has|have) (?:also )?(?:been )?(?:shown|reported|demonstrated|proposed|suggested|associated|implicated|linked)\\b",
+   "\\b(?:studies|research|evidence) (?:has |have )?(?:shows?|shown|suggests?|suggested|indicates?|indicated|reports?|reported)\\b",
+   "\\b(?:is|are) (?:known|considered|widely|commonly|frequently|associated)\\b",
+   "\\bplays? (?:a |an )?(?:important|key|critical|crucial|central|major|vital) role\\b",
+   "\\b(?:e\\.g\\.|for example|for instance|reviewed in|recent(?:ly)?)\\b"
+  ],
+  "neutral": [
+   "\\b(?:reported|found|showed|observed|investigated|examined|studied|described|proposed|developed|analy[sz]ed)\\b"
+  ]
+ }
+}
