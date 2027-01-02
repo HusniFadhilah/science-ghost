@@ -4,6 +4,6 @@ out/
 test-results/
 __pycache__/
 .pytest_cache/
-data/
-manuscripts/
+/data/
+/manuscripts/
 *.tsbuildinfo
