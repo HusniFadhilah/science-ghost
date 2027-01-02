@@ -13,3 +13,5 @@ The site is static files in `web/out`. The first version is published at https:/
 Before making it public: review source terms (PROVENANCE_AND_LICENSING.md), name a contact for corrections, show the data date, and plan refreshes, because retraction status changes.
 
 The API (`uvicorn backend.app.main:app`) is optional, read-only, and has no authentication or rate limiting.
+
+When updating `main` from `web/out`, keep the files that are not part of the build: `git checkout -q HEAD -- vercel.json LICENSE NOTICE.md`.
